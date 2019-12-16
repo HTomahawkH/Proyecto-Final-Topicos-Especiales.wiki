@@ -1,7 +1,7 @@
 
 ##   Universidad Tecnológica de Panamá 
 
-## Tópicos Especiales I
+                   Tópicos Especiales I
 
 ## Proyecto Final
 
